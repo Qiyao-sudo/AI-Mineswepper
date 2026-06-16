@@ -1,0 +1,9 @@
+# 训练 DQN 玩扫雷（RTX 5070 Laptop / cu128）
+
+# 核心：torch 必须用 cu128 构建以支持 Blackwell sm_120
+# 安装命令：
+#   pip install --upgrade torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+numpy>=2.0
+gymnasium>=1.0
+tensorboard>=2.15

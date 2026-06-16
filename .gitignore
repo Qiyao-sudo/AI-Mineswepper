@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 训练产物（模型 checkpoint、日志、TensorBoard）
+models/
+models_v2/
+logs/
+logs_v2/
+*.pt
+*.pth
+events.out.tfevents.*
+
+# 保留目录结构（占位）
+!models/.gitkeep
+!logs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 计划文档（开发笔记，可选保留）
+# PLAN.md
